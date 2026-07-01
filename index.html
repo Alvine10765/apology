@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page1" class="page active">
+        <div class="heart-container">
+            <div class="heart">💔</div>
+        </div>
+        <h2>I messed up... 🥺</h2>
+        <button onclick="nextPage(2)">Fix it? ✨</button>
+    </div>
+
+    <div id="page2" class="page">
+        <h2>Let me explain... 💭</h2>
+        <div class="message-list">
+            <p>I messed up and I know it... 🟢</p>
+            <p>You mean everything to me 🦖</p>
+            <p>I can't imagine my life without you 🌟</p>
+            <p>Please give me another chance? 🙏</p>
+        </div>
+        <button onclick="nextPage(3)">I have something for you... 🎁</button>
+    </div>
+
+    <div id="page3" class="page">
+        <h2>I got you something special... ✨</h2>
+        <div class="gift-box" onclick="nextPage(4)">
+            🎁
+            <p style="font-size: 1rem; margin-top: 10px;">Click to open!</p>
+        </div>
+    </div>
+
+    <div id="page4" class="page">
+        <div id="status-emoji" class="rose">🌹</div> 
+        
+        <div class="card-text">
+            <p>You're more than my girl — you're my world.</p>
+            <p><strong>Do you forgive me? ❤️</strong></p>
+        </div>
+        
+        <div class="button-group">
+            <button id="yes-btn" onclick="nextPage(5)">Yes, I do! 🥰</button>
+            <button id="no-btn">No 😡</button>
+        </div>
+    </div>
+
+    <div id="page5" class="page">
+        <div class="emoji-large">🤗</div>
+        <h2>Thank you for forgiving me! 💕✨</h2>
+        <p>You're the best thing that ever happened to me!</p>
+        <button onclick="resetPages()">Start Over 🔄</button>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
